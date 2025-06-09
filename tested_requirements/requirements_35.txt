@@ -18,7 +18,7 @@ PyJWT==1.7.1
 pyOpenSSL==19.1.0
 python-dateutil==2.8.1
 pytz==2020.1
-requests==2.23.0
+requests==2.32.4
 s3transfer==0.3.3
 six==1.15.0
 snowflake-connector-python @ file:///home/user/trunk/Python/dist/docker/3.5/snowflake_connector_python-2.2.7-cp35-cp35m-linux_x86_64.whl
