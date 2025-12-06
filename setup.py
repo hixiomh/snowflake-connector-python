@@ -174,7 +174,7 @@ setup(
         'azure-storage-blob>=12.0.0,<13.0.0;python_version>="3.5.2"',
         'boto3>=1.4.4,<1.14',
         'requests<2.24.0',
-        'urllib3>=1.20,<1.26.0',
+        'urllib3>=1.20,<2.7.0',
         'certifi<2021.0.0',
         'pytz<2021.0',
         'pycryptodomex>=3.2,!=3.5.0,<4.0.0',
